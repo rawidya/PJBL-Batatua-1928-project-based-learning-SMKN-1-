@@ -4,7 +4,7 @@ Website statis untuk **Kedai Batatua 1928** yang berisi halaman profil kedai unt
 
 Dibuat menggunakan HTML, Tailwind CSS (via CDN), Font Awesome, Chart.js, dan JavaScript vanilla — tanpa framework maupun backend, sehingga bisa langsung dibuka di browser.
 
-## ✨ Fitur
+## Fitur
 
 ### Halaman Pelanggan
 - **Login (`index.html`)** — halaman login awal sebelum masuk ke beranda.
@@ -22,7 +22,7 @@ Dibuat menggunakan HTML, Tailwind CSS (via CDN), Font Awesome, Chart.js, dan Jav
 
 > **Catatan:** Login admin masih berupa simulasi — username minimal 3 karakter dan password minimal 6 karakter akan diterima. Data menu dan galeri disimpan di memori halaman (belum terhubung database), jadi perubahan akan hilang saat halaman di-refresh.
 
-## 🗂️ Struktur Folder
+## Struktur Folder
 
 ```
 PJBL-Batatua-1928/
@@ -39,7 +39,7 @@ PJBL-Batatua-1928/
 └── Assets/                  # Gambar, logo, dan aset visual
 ```
 
-## 🧰 Teknologi
+## Teknologi
 
 - HTML5 & CSS3
 - [Tailwind CSS](https://tailwindcss.com/) (CDN)
@@ -49,14 +49,14 @@ PJBL-Batatua-1928/
 
 > Karena Tailwind, Font Awesome, dan Chart.js dimuat lewat CDN, dibutuhkan koneksi internet saat membuka halaman.
 
-## 🚀 Cara Clone
+## Cara Clone
 
 ```bash
 git clone https://github.com/rawidya/PJBL-Batatua-1928.git
 cd PJBL-Batatua-1928
 ```
 
-## ▶️ Cara Menjalankan
+## ▶ Cara Menjalankan
 
 Tidak diperlukan instalasi atau build. Pilih salah satu cara berikut:
 
@@ -76,6 +76,6 @@ npx serve .
 
 Lalu buka `http://localhost:8000/Homepage.html` di browser.
 
-## 📄 Lisensi
+## Lisensi
 
 Proyek ini dibuat untuk keperluan tugas PJBL. Silakan hubungi pemilik repo untuk informasi penggunaan lebih lanjut.
